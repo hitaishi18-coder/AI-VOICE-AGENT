@@ -94,3 +94,6 @@ python cursor.py
 > [!IMPORTANT]
 > This project requires a working microphone and an active internet connection for Speech-to-Text and LLM queries.
 
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/510a09fd-1eb6-4d51-9b4c-11a8116778af" />
+
